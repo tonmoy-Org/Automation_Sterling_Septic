@@ -1,0 +1,92 @@
+[
+  {
+    "component": "Drainfield (disposal): Gravity",
+    "userDefinedLabel": "",
+    "manufacturer": "",
+    "model": "",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "2"
+  },
+  {
+    "component": "TANK: Septic Tank - 2 Compartment",
+    "userDefinedLabel": "",
+    "manufacturer": "",
+    "model": "",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "3"
+  },
+  {
+    "component": "TANK: Septic Tank - 3 Compartment",
+    "userDefinedLabel": "",
+    "manufacturer": "",
+    "model": "",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "4"
+  },
+  {
+    "component": "Drainage: Curtain Drain",
+    "userDefinedLabel": "",
+    "manufacturer": "Site Constructed",
+    "model": "",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "5"
+  },
+  {
+    "component": "TANK: Septic Tank - 1 Compartment",
+    "userDefinedLabel": "",
+    "manufacturer": "",
+    "model": "",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "6"
+  },
+  {
+    "component": "Pump: Siphon",
+    "userDefinedLabel": "xyz UPDATED - MODIFIED Test",
+    "manufacturer": "Franklin",
+    "model": "1.5 h.p.",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "7"
+  },
+  {
+    "component": "Pump: Siphon",
+    "userDefinedLabel": "xyz UPDATED - MODIFIED Test",
+    "manufacturer": "Franklin",
+    "model": "1.5 h.p.",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "9"
+  },
+  {
+    "component": "Pump: Siphon",
+    "userDefinedLabel": "xyz",
+    "manufacturer": "Franklin",
+    "model": "1.5 h.p.",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "10"
+  },
+  {
+    "component": "Aerobic Treatment Unit: ATU",
+    "userDefinedLabel": "xyz UPDATED - MODIFIED TONMOY",
+    "manufacturer": "Aquapoint, Inc.",
+    "model": "Bioclere 24/20-1600",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "11"
+  },
+  {
+    "component": "Aerobic Treatment Unit: ATU",
+    "userDefinedLabel": "xyz UPDATED - MODIFIED Tanvir",
+    "manufacturer": "Aquapoint, Inc.",
+    "model": "Bioclere 24/20-1600",
+    "serial": "",
+    "tankSize": "",
+    "sortOrder": "12"
+  }
+]
